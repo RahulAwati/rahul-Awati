@@ -1,1 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahul Awati | Portfolio</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --accent: #22d3ee;
+            --text-main: #f1f5f9;
+            --text-dim: #94a3b8;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            padding: 4rem 0;
+            background: radial-gradient(circle at top, #1e293b 0%, #0f172a 100%);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        .highlight { color: var(--accent); }
+
+        .contact-bar {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: var(--text-dim);
+        }
+
+        /* Glass Cards */
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        h2 {
+            border-left: 4px solid var(--accent);
+            padding-left: 1rem;
+            margin-top: 0;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-tag {
+            background: rgba(34, 211, 238, 0.1);
+            color: var(--accent);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.85rem;
+        }
+
+        /* Projects */
+        .project {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .project:last-child { border: 0; }
+
+        .tech-stack {
+            font-size: 0.8rem;
+            color: var(--accent);
+            font-family: monospace;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem 0;
+            color: var(--text-dim);
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>RAHUL <span class="highlight">AWATI</span></h1>
+    <p>Software Development | Computer Science & Engineering Student</p>
+    <div class="contact-bar">
+        8197673172 | rahulawati476@gmail.com | linkedin.com/in/rahul-awati-612887395
+    </div>
+</header>
+
+<div class="container">
+    
+    <section class="card">
+        <h2>Professional Summary</h2>
+        [span_4](start_span)<p>A highly motivated and detail-oriented final-year Computer Science and Engineering student[span_4](end_span). [span_5](start_span)Proficient in Java, Data Structures and Algorithms, OOPs, DBMS, and Computer Networks[span_5](end_span).</p>
+    </section>
+
+    <section class="card">
+        <h2>Key Projects</h2>
+        
+        <div class="project">
+            <span class="tech-stack">Python • Machine Learning • IoT • Flask</span>
+            <h3>Water Quality Monitoring System Using AI</h3>
+            [span_6](start_span)[span_7](start_span)<p>Developed an intelligent solution using pH, turbidity, and TDS sensors to detect contamination in real time[span_6](end_span)[span_7](end_span). [span_8](start_span)[span_9](start_span)Implemented ML models to classify water safety levels with high accuracy[span_8](end_span)[span_9](end_span).</p>
+        </div>
+
+        <div class="project">
+            <span class="tech-stack">JavaScript • Python/Flask • MySQL • Analytics</span>
+            <h3>Stakeholder Feedback System</h3>
+            [span_10](start_span)<p>Built a centralized platform for managing feedback with role-based access[span_10](end_span). [span_11](start_span)[span_12](start_span)Integrated sentiment analysis and automated reporting for data-driven decision-making[span_11](end_span)[span_12](end_span).</p>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Technical Expertise</h2>
+        <div class="skills-grid">
+            <div class="skill-tag">Java</div>
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">Spring Boot</div>
+            <div class="skill-tag">Angular</div>
+            <div class="skill-tag">REST API</div>
+            <div class="skill-tag">MySQL</div>
+            <div class="skill-tag">AWS (EC2/S3)</div>
+            <div class="skill-tag">Linux</div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Education</h2>
+        [span_13](start_span)<p><strong>B.E in Computer Science & Engineering</strong>[span_13](end_span)<br>
+        BLDEA's V P Dr PG Halakatti College of Engineering | [span_14](start_span)CGPA: 6.5[span_14](end_span)<br>
+        PUC: 80% (2022) | [span_15](start_span)SSLC: 78% (2020)[span_15](end_span)</p>
+    </section>
+
+</div>
+
+<footer>
+    &copy; 2026 Rahul Awati • Built with Code & Passion
+</footer>
+
+</body>
+</html>
 
